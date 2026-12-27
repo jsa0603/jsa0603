@@ -2,7 +2,7 @@
 
 Finance and operations leader by day, builder by night. I am a General Manager running a large convention venue P&L in the Salt Lake City area, with a Master of Accountancy behind me. In my own time I design and build software systems with AI, end to end.
 
-My role in these projects is the one I play at work. I set the requirements, the architecture, the rules, and the quality bar. Implementation is done with Muse, Meta's AI agent, working under my direction. I review the output, verify it against primary sources, and decide what ships.
+My role in these projects is the one I play at work. I co-design the systems as we build them: the concepts, requirements, rules, and quality bar are mine, and the architecture evolves under my direction as the work teaches us things. Implementation is done with Muse, Meta's AI agent, working under my direction. I review the output, verify it against primary sources, and decide what ships.
 
 ## What I am building
 
@@ -28,7 +28,7 @@ Dashboards and scheduled agents for household finance, health, and family logist
 
 ## How I work with AI
 
-- **Direct the system.** The requirements, rules, and quality bars are mine.
+- **Design and direct the system.** The concepts, requirements, rules, and quality bars are mine, and I stay in the design as it evolves.
 - **Verify against primary sources,** not against the model's confidence.
 - **Measure cost** the way I would any other budget line, and optimize as usage grows.
 - **Iterate in small loops:** ship, review or playtest, fix, repeat.
