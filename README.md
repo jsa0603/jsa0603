@@ -20,7 +20,7 @@ A watercolor storybook app for early readers, on iOS and Android, that I designe
 
 ### Ynirsa
 
-A cozy village RPG I am designing: systems, economy, and progression, built iteratively with AI pair-development and real playtest and fix cycles. Playtesting is a standing reminder that a design which reads well and a design which plays well are two different things.
+A cozy village RPG I am designing. Ynirsa is a placeholder project name, a working title while the game takes shape. The design work is systems, economy, and progression, built iteratively with AI pair-development and real playtest and fix cycles. Playtesting is a standing reminder that a design which reads well and a design which plays well are two different things.
 
 ### Personal automation stack
 
