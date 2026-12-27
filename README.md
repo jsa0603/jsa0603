@@ -4,6 +4,16 @@ Finance and operations leader by day, builder by night. I am a General Manager r
 
 My role in these projects is the one I play at work. I co-design the systems as we build them: the concepts, requirements, rules, and quality bar are mine, and the architecture evolves under my direction as the work teaches us things. Implementation is done with Muse, Meta's AI agent, working under my direction. I review the output, verify it against primary sources, and decide what ships.
 
+## AI practice
+
+Capabilities I use weekly, each with a working system below to point to:
+
+- **Agentic workflow design.** Deterministic scripts gather and pre-filter; the model is reserved for judgment, verification, and writing.
+- **API-driven automation.** Production integrations with the eBay Browse API, applicant tracking feeds (Greenhouse, Ashby, Workday), and banking data through Plaid.
+- **Verification and governance.** AI output is checked against primary sources, and pipelines carry self-checks that block bad results instead of passing them through.
+- **AI cost management.** Token spend is measured per job and managed like any other budget line. One redesign pass removed an estimated 30M tokens a week of pure waste.
+- **Iterative delivery.** Small loops with real QA: ship, verify, fix, repeat, with cadence matched to how fast the underlying data actually changes.
+
 ## What I am building
 
 ### Automation bridges: scripts gather, AI judges
@@ -12,19 +22,15 @@ A design pattern I developed for my own workflows. Cheap, deterministic scripts 
 
 - **eBay bridge.** Gathers and pre-filters marketplace listings through the eBay Browse API, so the agent curates finds instead of browsing hundreds of listings by hand.
 - **Jobs bridge.** Polls Greenhouse, Ashby, and Workday applicant tracking feeds, plus keyword-based discovery, and flags what changed, so tracked postings stay current without daily manual re-checking.
-- **Payoff.** Replacing routine agent browsing with scripts cut an estimated tens of millions of tokens per week across my systems (one dashboard rework alone saved roughly 30M tokens weekly), while making the data fresher and more accurate.
+- **Payoff.** Replacing routine agent browsing with scripts cut an estimated tens of millions of tokens per week across my systems, while making the data fresher and more accurate.
 
-### Moonbrook
+### App development
 
-A watercolor storybook app for early readers, on iOS and Android, that I designed and am product-managing toward launch. Tap-a-word phonics, parent-voice narration, and new story packs on a regular cadence. I built it first for my daughter, who remains the toughest QA reviewer I have.
-
-### Ynirsa
-
-A cozy village RPG I am designing. Ynirsa is a placeholder project name, a working title while the game takes shape. The design work is systems, economy, and progression, built iteratively with AI pair-development and real playtest and fix cycles. Playtesting is a standing reminder that a design which reads well and a design which plays well are two different things.
+I also design and build consumer apps end to end with AI pair-development, currently a children's reading app and a small game project, both in active development. The transferable craft is the point: product and systems design, holding one consistent art direction across hundreds of generated assets, and disciplined QA and playtest cycles where real users break the design and the design gets better. A design that reads well and a design that works well are two different things, and the loop is how you close the gap.
 
 ### Personal automation stack
 
-Dashboards and scheduled agents for household finance, health, and family logistics, run with an explicit cost discipline: measure what each automated job actually consumes, script the mechanical parts, and reserve the model for judgment.
+Dashboards and scheduled agents for household finance, health, and family logistics, run with the same discipline I would apply at work. A weekly finance refresh is fully scripted: the script pulls banking data, computes the aggregates, and reconciles them against self-checks before anything is written, so I review a verified summary instead of raw transactions. Change detectors watch things like an insurance repair claim and stay silent for days until a status actually moves, then hand me the diff. Nothing runs more often than its data changes.
 
 ## How I work with AI
 
