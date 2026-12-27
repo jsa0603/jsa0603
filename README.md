@@ -20,8 +20,8 @@ Capabilities I use weekly, each with a working system below to point to:
 
 A design pattern I developed for my own workflows. Cheap, deterministic scripts pull and pre-filter data through public APIs, and an AI agent spends its effort only where judgment matters: curation, verification, and writing.
 
-- **eBay bridge.** Gathers and pre-filters marketplace listings through the eBay Browse API, so the agent curates finds instead of browsing hundreds of listings by hand.
-- **Jobs bridge.** Polls Greenhouse, Ashby, and Workday applicant tracking feeds, plus keyword-based discovery, and flags what changed, so tracked postings stay current without daily manual re-checking.
+- **[eBay bridge](https://github.com/jsa0603/ebay-bridge).** Gathers and pre-filters marketplace listings through the eBay Browse API, so the agent curates finds instead of browsing hundreds of listings by hand.
+- **[Jobs bridge](https://github.com/jsa0603/jobs-bridge).** Polls Greenhouse, Ashby, and Workday applicant tracking feeds, plus keyword-based discovery, and flags what changed, so tracked postings stay current without daily manual re-checking.
 - **Payoff.** Replacing routine agent browsing with scripts cut an estimated tens of millions of tokens per week across my systems, while making the data fresher and more accurate.
 
 ### App development
