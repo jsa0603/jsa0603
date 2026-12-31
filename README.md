@@ -9,7 +9,7 @@ My role in these projects is the one I play at work. I co-design the systems as 
 Capabilities I use weekly, each with a working system below to point to:
 
 - **Agentic workflow design.** Deterministic scripts gather and pre-filter; the model is reserved for judgment, verification, and writing.
-- **API-driven automation.** Production integrations with the eBay Browse API, applicant tracking feeds (Greenhouse, Ashby, Workday), and banking data through Plaid.
+- **API-driven automation.** Production integrations with the eBay Browse API, the Etsy Open API v3, applicant tracking feeds (Greenhouse, Ashby, Workday), and banking data through Plaid.
 - **Verification and governance.** AI output is checked against primary sources, and pipelines carry self-checks that block bad results instead of passing them through.
 - **AI cost management.** Token spend is measured per job and managed like any other budget line. One redesign pass removed an estimated 30M tokens a week of pure waste.
 - **Iterative delivery.** Small loops with real QA: ship, verify, fix, repeat, with cadence matched to how fast the underlying data actually changes.
@@ -21,6 +21,7 @@ Capabilities I use weekly, each with a working system below to point to:
 A design pattern I developed for my own workflows. Cheap, deterministic scripts pull and pre-filter data through public APIs, and an AI agent spends its effort only where judgment matters: curation, verification, and writing.
 
 - **[eBay bridge](https://github.com/jsa0603/ebay-bridge-showcase).** Gathers and pre-filters marketplace listings through the eBay Browse API, so the agent curates finds instead of browsing hundreds of listings by hand.
+- **[Etsy bridge](https://github.com/jsa0603/etsy-bridge-showcase).** The same pattern against the Etsy Open API v3: scheduled searches with price ceilings and materials filters re-verified in code, structured JSON results committed back to the repo, and a two-part API key that lives only as Actions secrets.
 - **[Jobs bridge](https://github.com/jsa0603/jobs-bridge-showcase).** Polls Greenhouse, Ashby, and Workday applicant tracking feeds, plus keyword-based discovery, and flags what changed, so tracked postings stay current without daily manual re-checking.
 - **Payoff.** Replacing routine agent browsing with scripts cut an estimated tens of millions of tokens per week across my systems, while making the data fresher and more accurate.
 
